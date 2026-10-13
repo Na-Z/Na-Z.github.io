@@ -42,6 +42,8 @@ ________________________________________________________________________________
 
 <div class="mini news-scrollbox">
   <ul>
+    <li> <strong>[Oct 2026]</strong> I am awarded a grant titled "<i>Syn2Real 3D-to-Action Learning for Generalizable Robot Manipulation</i>" from TL@SUTD as the Principal Investigator!</li>
+    <li> <strong>[Oct 2026]</strong> I will serve as an Area Chair for Robotics: Science and Systems (RSS) 2027!</li>
     <li> <strong>[Sep 2026]</strong> Two papers about generalized object pose estimation and metric depth estimation are accepted at NeurIPS 2026!</li>
     <li> <strong>[Aug 2026]</strong> I will serve as an Area Chair for ICLR 2027!</li>
     <li> <strong>[Aug 2026]</strong> Two papers about unguided depth completion and weakly supervised affordance grounding are accepted at BMVC 2026!</li>
@@ -79,7 +81,7 @@ ________________________________________________________________________________
   <li> <strong>[Feb 2025]</strong> I am invitated to serve as an Associate Editor for <i>Knowledge-Based Systems</i> (Impact Factor: 7.6)!</li> 
   <li> <strong>[Feb 2025]</strong> One paper about semi-supervised medical domain generalization is accepted at TMM 2025!</li> 
   <li> <strong>[Jan 2025]</strong> One paper about 3D reconstruction and editing is accepted at ICLR 2025!</li> 
-  <li> <strong>[Dec 2024]</strong> I will serve as an Area Chair for NLPCC 2025!</li> 
+  <li> <strong>[Dec 2024]</strong> I will serve as an Area Chair for <a href="http://tcci.ccf.org.cn/conference/2025/index.php">NLPCC 2025</a>!</li> 
   <li> <strong>[Dec 2024]</strong> One paper about 3D visual grounding is accepted at AAAI 2025!</li> 
   <li> <strong>[Dec 2024]</strong> One paper about class-incremental 3D object detection is accepted at TIP 2024!</li> 
   <li> <strong>[Nov 2024]</strong> I will serve as a senior PC for IJCAI 2025!</li> 
@@ -344,7 +346,7 @@ ________________________________________________________________________________
                       <br>
                       <em>40th Annual Conference on Neural Information Processing Systems (NeurIPS), 2026</em> 
                       <br>
-                       [<a>Paper (Coming Soon)</a>]
+                      [<a href="https://paperreview99.github.io/GenCOPE/">Project</a>] [<a href="https://arxiv.org/pdf/2610.01758">Preprint</a>] 
                     </td>
           </tr>
           <tr>
@@ -1468,6 +1470,9 @@ ________________________________________________________________________________
 </h3>
 <div class="mini">
       <ul>
+        <li>Principal Investigator. TL@SUTD Seed Grant. <span style="color: #52adc8">S$200,000</span>. Jan 2027 - Jan 2029.
+       <span><br></span>Topic: <i>Syn2Real 3D-to-Action Learning for Generalizable Robot Manipulation</i>
+       </li> 
       <li>Principal Investigator. DSO Research Grant. <span style="color: #52adc8">S$1,200,000</span>. May 2026 - May 2029.
        <span><br></span>Topic: <i>X-Modal 3D Panoptic Segmentation Against Universal Distribution Shifts</i>
        </li> 
@@ -1524,7 +1529,7 @@ ________________________________________________________________________________
   <li> <strong>Technical Committee Member</strong>: IEEE-CAS Multimedia Systems & Applications (2024-2028)</li>
   <li> <strong>Journal Associate Editor (AE)</strong>: Knowledge-Based Systems (Feb 2025-), IEEE TCSVT (Nov 2025-)</li>
   <li> <strong>Conference Senior Area Chair (SAC)</strong>: ICME 2026 </li>
-  <li> <strong>Conference Area Chair (AC)</strong>: ICLR 2025/2026/2027, NeurIPS 2026, MM 2025/2026, NLPCC 2025 </li>
+  <li> <strong>Conference Area Chair (AC)</strong>: RSS2027, ICLR 2025/2026/2027, NeurIPS 2026, MM 2025/2026, NLPCC 2025 </li>
   <li> <strong>Conference Senior Program Committee (PC) Member</strong>: AAAI 2027, IJCAI 2025</li>
   </ul>
 </div>
