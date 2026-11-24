@@ -42,6 +42,8 @@ ________________________________________________________________________________
 
 <div class="mini news-scrollbox">
   <ul>
+    <li> <strong>[Oct 2026]</strong> I will serve as an Area Chair for CVPR 2027!</li>
+    <li> <strong>[Oct 2026]</strong> I will serve as an Area Chair for ICML 2027!</li>
     <li> <strong>[Oct 2026]</strong> I am awarded a grant titled "<i>Syn2Real 3D-to-Action Learning for Generalizable Robot Manipulation</i>" from TL@SUTD as the Principal Investigator!</li>
     <li> <strong>[Oct 2026]</strong> I will serve as an Area Chair for Robotics: Science and Systems (RSS) 2027!</li>
     <li> <strong>[Sep 2026]</strong> Two papers about generalized object pose estimation and metric depth estimation are accepted at NeurIPS 2026!</li>
@@ -360,7 +362,7 @@ ________________________________________________________________________________
                       <br>
                       <em>40th Annual Conference on Neural Information Processing Systems (NeurIPS), 2026</em> 
                       <br>
-                       [<a>Paper (Coming Soon)</a>]
+                       [<a href="https://arxiv.org/pdf/2602.09510">Preprint</a>]   [<a href="https://github.com/w2kun/AdaDS">Code</a>] 
                     </td>
            </tr>
           <tr>
@@ -374,7 +376,7 @@ ________________________________________________________________________________
                       <br>
                       <em>ACM Multimedia (MM), 2026</em> 
                       <br>
-                       [<a>Paper (Coming Soon)</a>]
+                        [<a href="https://dl.acm.org/doi/abs/10.1145/3767308.3836248">Paper</a>] 
                     </td>
            </tr>
           <tr>
@@ -1529,7 +1531,7 @@ ________________________________________________________________________________
   <li> <strong>Technical Committee Member</strong>: IEEE-CAS Multimedia Systems & Applications (2024-2028)</li>
   <li> <strong>Journal Associate Editor (AE)</strong>: Knowledge-Based Systems (Feb 2025-), IEEE TCSVT (Nov 2025-)</li>
   <li> <strong>Conference Senior Area Chair (SAC)</strong>: ICME 2026 </li>
-  <li> <strong>Conference Area Chair (AC)</strong>: RSS2027, ICLR 2025/2026/2027, NeurIPS 2026, MM 2025/2026, NLPCC 2025 </li>
+  <li> <strong>Conference Area Chair (AC)</strong>: ICML 2027, CVPR 2027, RSS2027, ICLR 2025/2026/2027, NeurIPS 2026, MM 2025/2026, NLPCC 2025 </li>
   <li> <strong>Conference Senior Program Committee (PC) Member</strong>: AAAI 2027, IJCAI 2025</li>
   </ul>
 </div>
