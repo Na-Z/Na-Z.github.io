@@ -99,7 +99,7 @@ ________________________________________________________________________________
   <li> <strong>[Jul 2024]</strong> Two papers about domain generalized 3D semantic segmentation and UDA for 3D object detection are accepted at BMVC 2024!</li>
   <li> <strong>[Jul 2024]</strong> Two papers about generalizable neural semantic fields and point cloud representation learning are accepted at MM 2024!</li>
   <li> <strong>[Jul 2024]</strong> Two papers about open-vocabulary 3D object detection and 3D Gaussain splatting editing are accepted at ECCV 2024!</li>
-  <li> <strong>[Apr 2024]</strong> I am honored to have been selected as a DAAD AInet fellow. 
+  <li> <strong>[Apr 2024]</strong> I am honored to have been selected as a DAAD AInet fellow! </li>
   <li> <strong>[Jan 2024]</strong> One paper about language-guided 3D affordance segmentation is accepted at CVPR 2024!</li>
   <li> <strong>[Jan 2024]</strong> One paper about semi-supervised 3D instance segmentation is accepted at ICRA 2024!</li>
   <li> <strong>[Dec 2023]</strong> I am awarded a grant titled "<i>MANTIS - Cross-modality Resiliency against Real-world Attacks</i>" from DSO as the sole Principal Investigator!</li>
@@ -339,7 +339,7 @@ ________________________________________________________________________________
 <p class="publication-filter__empty">No publications found for this year.</p>
 
 <table cellspacing="0" cellpadding="0" class="noBorder" id="selected-publications">
-          <tbody> 
+    <tbody> 
           <tr>
               <td class="noBorder" width="40%">
                         <img width="320" src="../images/TTT360_teaser.png" border="0">
