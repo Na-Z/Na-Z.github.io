@@ -42,11 +42,13 @@ ________________________________________________________________________________
 
 <div class="mini news-scrollbox">
   <ul>
-    <li> <strong>[Oct 2026]</strong> I will serve as an Area Chair for CVPR 2027!</li>
+    <li> <strong>[Dec 2026]</strong> Two papers about hierarchical open-vocabulary object navigation and zero-shot panoramic depth estimation are accepted at AAAI 2027!</li>
+    <li> <strong>[Oct 2026]</strong> I will serve as a Lead Area Chair for CVPR 2027!</li>
     <li> <strong>[Oct 2026]</strong> I will serve as an Area Chair for ICML 2027!</li>
     <li> <strong>[Oct 2026]</strong> I am awarded a grant titled "<i>Syn2Real 3D-to-Action Learning for Generalizable Robot Manipulation</i>" from TL@SUTD as the Principal Investigator!</li>
     <li> <strong>[Oct 2026]</strong> I will serve as an Area Chair for Robotics: Science and Systems (RSS) 2027!</li>
     <li> <strong>[Sep 2026]</strong> Two papers about generalized object pose estimation and metric depth estimation are accepted at NeurIPS 2026!</li>
+    <li> <strong>[Sep 2026]</strong> I am honored to have been selected as Singapore’s National Finalist for the 2026 UL–ASEAN–U.S. Science Prize for Women (Mid-Career Category)!</li>
     <li> <strong>[Aug 2026]</strong> I will serve as an Area Chair for ICLR 2027!</li>
     <li> <strong>[Aug 2026]</strong> Two papers about unguided depth completion and weakly supervised affordance grounding are accepted at BMVC 2026!</li>
     <li> <strong>[Jul 2026]</strong> I will serve as a Senior Program Committee (SPC) for AAAI 2027!</li>
@@ -97,6 +99,7 @@ ________________________________________________________________________________
   <li> <strong>[Jul 2024]</strong> Two papers about domain generalized 3D semantic segmentation and UDA for 3D object detection are accepted at BMVC 2024!</li>
   <li> <strong>[Jul 2024]</strong> Two papers about generalizable neural semantic fields and point cloud representation learning are accepted at MM 2024!</li>
   <li> <strong>[Jul 2024]</strong> Two papers about open-vocabulary 3D object detection and 3D Gaussain splatting editing are accepted at ECCV 2024!</li>
+  <li> <strong>[Apr 2024]</strong> I am honored to have been selected as a DAAD AInet fellow. 
   <li> <strong>[Jan 2024]</strong> One paper about language-guided 3D affordance segmentation is accepted at CVPR 2024!</li>
   <li> <strong>[Jan 2024]</strong> One paper about semi-supervised 3D instance segmentation is accepted at ICRA 2024!</li>
   <li> <strong>[Dec 2023]</strong> I am awarded a grant titled "<i>MANTIS - Cross-modality Resiliency against Real-world Attacks</i>" from DSO as the sole Principal Investigator!</li>
@@ -337,6 +340,34 @@ ________________________________________________________________________________
 
 <table cellspacing="0" cellpadding="0" class="noBorder" id="selected-publications">
           <tbody> 
+          <tr>
+              <td class="noBorder" width="40%">
+                        <img width="320" src="../images/TTT360_teaser.png" border="0">
+                    </td>
+                    <td>
+                      <b>TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation</b>
+                      <br>
+                      Jiayi Yuan, De Wen Soh, <strong>Na Zhao*</strong>
+                      <br>
+                      <em>41st AAAI Conference on Artificial Intelligence, 2027</em> 
+                      <br>
+                      [<a>Paper (Coming Soon)</a>]
+              </td>
+          </tr>
+          <tr>
+                    <td class="noBorder" width="40%">
+                        <img width="320" src="../images/sap-nav_teaser.png" border="0">
+                    </td>
+                    <td>
+                      <b>SAP-Nav: Spatial Semantic Representation Meets Active Perception for Hierarchical Open-Vocabulary Object Navigation</b>
+                      <br>
+                      Xuetong Pei, Jian Liu, Vidura Munasinghe, Bo Miao, U-Xuan Tan, Wenrui Ding<sup>#</sup>, <strong>Na Zhao</strong><sup>#</sup>
+                      <br>
+                      <em>41st AAAI Conference on Artificial Intelligence, 2027</em> 
+                      <br>
+                      [<a href="https://xuetongpei.github.io/SAP-Nav//">Project</a>] [<a href="https://arxiv.org/pdf/2608.12707">Preprint</a>] 
+                    </td>
+          </tr>
           <tr>
                     <td class="noBorder" width="40%">
                         <img width="320" src="../images/GenCOPE_teaser.png" border="0">
@@ -628,7 +659,7 @@ ________________________________________________________________________________
                       <br>
                       <em>The British Machine Vision Conference (BMVC), 2026 </em> 
                       <br>
-                      [<a href="https://arxiv.org/pdf/2609.06007">Preprint</a>] 
+                      [<a href="https://arxiv.org/pdf/2609.06007">Preprint</a>] [<a href="https://bmvc2026.bmva.org/proceedings/papers/paper_00494/">Paper</a>]
                     </td>
               </tr>
             <tr>
@@ -642,7 +673,7 @@ ________________________________________________________________________________
                       <br>
                       <em>The British Machine Vision Conference (BMVC), 2026 </em> 
                       <br>
-                      [<a>Paper (Coming Soon)</a>]
+                      [<a href="https://bmvc2026.bmva.org/proceedings/papers/paper_01665/">Paper</a>]
                     </td>
               </tr>
           <tr>
@@ -670,7 +701,7 @@ ________________________________________________________________________________
                       <br>
                       <em>IEEE International Conference on Multimedia & Expo (ICME), 2026 </em> 
                       <br>
-                      [<a>Paper (Coming soon) </a>]
+                      [<a href="https://www.computer.org/csdl/proceedings-article/icme/2026/11790827/2lRAPxMTKCI">Paper</a>]
                     </td>
           </tr>
           <tr>
@@ -1472,7 +1503,7 @@ ________________________________________________________________________________
 </h3>
 <div class="mini">
       <ul>
-        <li>Principal Investigator. TL@SUTD Seed Grant. <span style="color: #52adc8">S$200,000</span>. Jan 2027 - Jan 2029.
+        <li>Principal Investigator. TL@SUTD Seed Grant. <span style="color: #52adc8">S$200,000</span>. Jun 2027 - May 2029.
        <span><br></span>Topic: <i>Syn2Real 3D-to-Action Learning for Generalizable Robot Manipulation</i>
        </li> 
       <li>Principal Investigator. DSO Research Grant. <span style="color: #52adc8">S$1,200,000</span>. May 2026 - May 2029.
@@ -1531,7 +1562,7 @@ ________________________________________________________________________________
   <li> <strong>Technical Committee Member</strong>: IEEE-CAS Multimedia Systems & Applications (2024-2028)</li>
   <li> <strong>Journal Associate Editor (AE)</strong>: Knowledge-Based Systems (Feb 2025-), IEEE TCSVT (Nov 2025-)</li>
   <li> <strong>Conference Senior Area Chair (SAC)</strong>: ICME 2026 </li>
-  <li> <strong>Conference Area Chair (AC)</strong>: ICML 2027, CVPR 2027, RSS2027, ICLR 2025/2026/2027, NeurIPS 2026, MM 2025/2026, NLPCC 2025 </li>
+  <li> <strong>Conference Area Chair (AC)</strong>: CVPR 2027 (Lead AC), ICML 2027, RSS2027, ICLR 2025/2026/2027, NeurIPS 2026, MM 2025/2026, NLPCC 2025 </li>
   <li> <strong>Conference Senior Program Committee (PC) Member</strong>: AAAI 2027, IJCAI 2025</li>
   </ul>
 </div>
